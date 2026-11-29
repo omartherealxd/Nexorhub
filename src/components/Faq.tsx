@@ -39,14 +39,14 @@ export default function Faq() {
                       type="button"
                       onClick={() => setOpen(isOpen ? null : i)}
                       aria-expanded={isOpen}
-                      className="flex w-full items-center justify-between gap-6 py-7 text-left"
+                      className="group flex w-full items-center justify-between gap-6 py-7 text-left"
                     >
                       <span className="flex items-baseline gap-5">
                         <span className="font-mono text-[11px] tracking-[0.2em] text-ember/80">
                           0{i + 1}
                         </span>
                         <span
-                          className={`font-display text-lg font-bold tracking-tight transition-colors duration-300 sm:text-xl ${
+                          className={`font-display text-lg font-bold tracking-tight transition-colors duration-300 group-hover:text-ember sm:text-xl ${
                             isOpen ? 'text-ember' : 'text-white'
                           }`}
                         >

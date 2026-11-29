@@ -107,10 +107,15 @@ export const projects: Project[] = [
     description:
       'A UI library concept focused on reusable interface elements, consistent styling and the NexoR visual identity.',
     status: 'Prototype',
-    image: '/assets/projects/nexor-ui-library/main.jpg',
+    image: '/assets/projects/nexor-ui-library/icon/icon.jpg',
     gallery: [
-      '/assets/projects/nexor-ui-library/shot-01.jpg',
-      '/assets/projects/nexor-ui-library/shot-02.jpg',
+      '/assets/projects/nexor-ui-library/screenshots/shot-01.jpg',
+      '/assets/projects/nexor-ui-library/screenshots/shot-02.jpg',
+      '/assets/projects/nexor-ui-library/screenshots/shot-03.jpg',
+      '/assets/projects/nexor-ui-library/screenshots/shot-04.jpg',
+      '/assets/projects/nexor-ui-library/screenshots/shot-05.jpg',
+      '/assets/projects/nexor-ui-library/screenshots/shot-06.jpg',
+      '/assets/projects/nexor-ui-library/screenshots/shot-07.jpg',
     ],
     features: [
       'Reusable interface components',
@@ -156,12 +161,46 @@ export const developers: Developer[] = [
 ];
 
 export const galleryImages = [
-  { src: '/assets/gallery/interface-01.jpg', caption: 'NexoR UI — interface concept', span: 'tall' },
-  { src: '/assets/gallery/concept-01.jpg', caption: 'Visual exploration', span: 'wide' },
-  { src: '/assets/gallery/ui-01.jpg', caption: 'Panel composition', span: 'normal' },
-  { src: '/assets/gallery/dev-01.jpg', caption: 'Development preview', span: 'normal' },
-  { src: '/assets/gallery/ui-02.jpg', caption: 'Role concept study', span: 'tall' },
-  { src: '/assets/gallery/concept-02.jpg', caption: 'Identity exploration', span: 'wide' },
+  {
+    src: '/assets/projects/nexor-ui-library/screenshots/shot-01.jpg',
+    caption: 'NexoR UI Library — dashboard interface',
+    span: 'wide',
+  },
+  {
+    src: '/assets/projects/nexor-ui-library/icon/icon.jpg',
+    caption: 'NexoR UI Library — official icon',
+    span: 'tall',
+  },
+  {
+    src: '/assets/projects/nexor-ui-library/screenshots/shot-02.jpg',
+    caption: 'NexoR UI Library — navigation system',
+    span: 'normal',
+  },
+  {
+    src: '/assets/projects/nexor-ui-library/screenshots/shot-03.jpg',
+    caption: 'NexoR UI Library — interface detail',
+    span: 'normal',
+  },
+  {
+    src: '/assets/projects/nexor-ui-library/screenshots/shot-04.jpg',
+    caption: 'NexoR UI Library — player panel',
+    span: 'wide',
+  },
+  {
+    src: '/assets/projects/nexor-ui-library/screenshots/shot-05.jpg',
+    caption: 'NexoR UI Library — system preview',
+    span: 'normal',
+  },
+  {
+    src: '/assets/projects/nexor-ui-library/screenshots/shot-06.jpg',
+    caption: 'NexoR UI Library — visual study',
+    span: 'normal',
+  },
+  {
+    src: '/assets/projects/nexor-ui-library/screenshots/shot-07.jpg',
+    caption: 'NexoR UI Library — final interface capture',
+    span: 'wide',
+  },
 ] as const;
 
 export const faqs = [

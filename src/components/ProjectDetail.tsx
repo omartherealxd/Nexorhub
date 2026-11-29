@@ -23,6 +23,7 @@ export default function ProjectDetail({
   }, [onClose]);
 
   const showRoles = project.id === 'nexor-ui';
+  const isLibrary = project.id === 'nexor-ui-library';
 
   return (
     <div
@@ -61,11 +62,12 @@ export default function ProjectDetail({
 
         <div className="px-5 pb-20 sm:px-8 lg:px-12">
           {/* Hero visual */}
-          <div className="relative mt-8 aspect-[16/8] w-full overflow-hidden border border-line">
+          <div className="image-sheen relative mt-8 aspect-[16/8] w-full overflow-hidden rounded-2xl border border-white/[0.09]">
             <SmartImage
               src={project.image}
               alt={`${project.name} — main visual`}
               className="absolute inset-0"
+              imgClassName={isLibrary ? '!object-contain bg-[#050505] p-10 sm:p-16' : ''}
               eager
             />
             <div className="absolute inset-0 bg-gradient-to-t from-ink-950/85 via-ink-950/20 to-transparent" />
@@ -89,7 +91,7 @@ export default function ProjectDetail({
 
           {/* Features + meta split */}
           <div className="mt-12 grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
-            <div className="border border-line bg-ink-850 p-7 sm:p-9">
+            <div className="glass-panel rounded-2xl p-7 sm:p-9">
               <p className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.25em] text-ember">
                 <CheckCircle2 className="h-4 w-4" />
                 Features & design direction
@@ -127,7 +129,7 @@ export default function ProjectDetail({
             </div>
 
             <div className="flex flex-col gap-6">
-              <div className="border border-line bg-ink-850 p-7">
+              <div className="glass-panel rounded-2xl p-7">
                 <p className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.25em] text-ember">
                   <Info className="h-4 w-4" />
                   Highlights
@@ -138,7 +140,7 @@ export default function ProjectDetail({
                   </p>
                 ))}
               </div>
-              <div className="border border-line bg-ink-850 p-7">
+              <div className="glass-panel rounded-2xl p-7">
                 <p className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.25em] text-ember">
                   <Cpu className="h-4 w-4" />
                   Technologies
@@ -151,7 +153,7 @@ export default function ProjectDetail({
                   ))}
                 </div>
               </div>
-              <div className="border border-line bg-ink-850 p-7">
+              <div className="glass-panel rounded-2xl p-7">
                 <p className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.25em] text-ember">
                   <UserSquare className="h-4 w-4" />
                   Credits
@@ -168,7 +170,7 @@ export default function ProjectDetail({
               {project.gallery.map((src, i) => (
                 <div
                   key={src}
-                  className={`relative overflow-hidden border border-line ${
+                  className={`image-sheen relative overflow-hidden rounded-xl border border-white/[0.09] ${
                     i === 0 ? 'sm:col-span-2 lg:col-span-2 aspect-[16/8]' : 'aspect-[4/3]'
                   }`}
                 >
@@ -177,7 +179,7 @@ export default function ProjectDetail({
               ))}
             </div>
             <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.2em] text-white/25">
-              Screenshots will appear here once real captures are added.
+              {isLibrary ? 'Authentic interface captures from the current prototype.' : 'Additional captures can be added as this project develops.'}
             </p>
           </div>
         </div>

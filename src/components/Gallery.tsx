@@ -66,14 +66,14 @@ export default function Gallery() {
                 key={img.src}
                 type="button"
                 onClick={() => setLightbox(i)}
-                className={`group relative overflow-hidden border border-line transition-colors duration-500 hover:border-ember/40 ${spanClass(img.span)}`}
+                className={`image-sheen group relative overflow-hidden rounded-2xl border border-white/[0.09] transition-colors duration-500 hover:border-ember/40 ${spanClass(img.span)}`}
                 aria-label={`Enlarge: ${img.caption}`}
               >
                 <SmartImage
                   src={img.src}
                   alt={img.caption}
                   className="absolute inset-0 h-full w-full"
-                  imgClassName="transition-transform duration-700 ease-out group-hover:scale-[1.05]"
+                  imgClassName={`${img.src.includes('/icon/') ? '!object-contain bg-[#050505] p-8' : ''} transition-transform duration-700 ease-out group-hover:scale-[1.05]`}
                 />
                 <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
                 <span className="pointer-events-none absolute bottom-4 left-4 right-4 flex items-center justify-between opacity-0 transition-all duration-500 group-hover:opacity-100">
@@ -124,8 +124,8 @@ export default function Gallery() {
           </button>
 
           <figure className="max-h-full w-full max-w-4xl" onClick={(e) => e.stopPropagation()}>
-            <div className="relative aspect-[16/10] w-full overflow-hidden border border-line bg-ink-850">
-              <SmartImage src={current.src} alt={current.caption} className="absolute inset-0" eager />
+            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-white/[0.09] bg-ink-850">
+              <SmartImage src={current.src} alt={current.caption} className="absolute inset-0" imgClassName={current.src.includes('/icon/') ? '!object-contain bg-[#050505] p-10' : ''} eager />
             </div>
             <figcaption className="mt-4 flex items-center justify-between">
               <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/70">

@@ -70,6 +70,16 @@
     @apply border border-line bg-ink-800;
   }
 
+  .glass-panel {
+    @apply border border-white/[0.09] bg-white/[0.035] shadow-[0_24px_80px_rgba(0,0,0,0.22)] backdrop-blur-xl;
+  }
+
+  .soft-grid {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
   .status-chip {
     @apply inline-flex items-center gap-2 rounded-full border px-3 py-1 font-mono text-[10px] font-medium uppercase tracking-[0.18em];
   }
@@ -85,6 +95,19 @@
     background-image: linear-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px),
       linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
     background-size: 64px 64px;
+  }
+
+  .image-sheen::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(120deg, transparent 28%, rgba(255, 255, 255, 0.08) 42%, transparent 55%);
+    transform: translateX(-120%);
+    transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .image-sheen:hover::after {
+    transform: translateX(120%);
   }
 
   .mask-fade-y {
